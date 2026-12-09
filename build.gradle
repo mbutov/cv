@@ -29,14 +29,14 @@ asciidoctor {
             backends: ['html5', 'pdf']
         ]
 
+        // оформление как у главной https://mbutov.github.io/: свой стиль без
+        // шрифтов и иконок с CDN, шапка со ссылками и метатеги - в docinfo
         attributes = [
-            toclevels           : 4,
-            toc                 : 'left',
-            sectanchors         : 'true',
-            sectnums            : '',
-            sectnumlevels       : 5,
-            icons               : 'font',
-            'source-highlighter': 'coderay'
+            sectanchors  : 'true',
+            stylesheet   : 'cv.css',
+            'webfonts!'  : '',
+            nofooter     : '',
+            docinfo      : 'private'
         ]
     }
 
