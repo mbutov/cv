@@ -1,6 +1,9 @@
 = Максим Бутов
+ifdef::backend-html5[]
+:title: Максим Бутов - резюме
+endif::[]
 
-image::maxim_butov_resized.png[Maxim Butov]
+image::maxim_butov_square.png[Максим Бутов,role=photo]
 
 link:mailto:mbutov@gmail.com[mbutov@gmail.com]
 

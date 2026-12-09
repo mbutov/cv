@@ -1,0 +1,145 @@
+/* Стиль резюме в HTML - как у главной https://mbutov.github.io/ (style.css там же) */
+
+:root {
+    color-scheme: light dark;
+    --fg: #1f2328;
+    --muted: #59636e;
+    --bg: #ffffff;
+    --card: #f6f8fa;
+    --border: #d1d9e0;
+    --link: #0969da;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fg: #e6edf3;
+        --muted: #9198a1;
+        --bg: #0d1117;
+        --card: #151b23;
+        --border: #3d444d;
+        --link: #4493f8;
+    }
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+#header, #content, .site-nav {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.site-nav {
+    display: flex;
+    gap: 16px;
+    padding-top: 24px;
+    font-size: 14px;
+}
+
+.site-nav .right {
+    margin-left: auto;
+    display: flex;
+    gap: 16px;
+}
+
+/* сборка Gradle подставляет "version unspecified" - строка не нужна */
+#header .details {
+    display: none;
+}
+
+#header h1 {
+    margin: 32px 0 0;
+    font-size: 32px;
+}
+
+/* фото справа от имени и контактов, круглое, как на главной */
+.imageblock.photo {
+    float: right;
+    margin: -56px 0 16px 24px;
+}
+
+.imageblock.photo img {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#preamble .paragraph p {
+    margin: 4px 0;
+}
+
+h2 {
+    clear: both;
+    margin: 40px 0 12px;
+    font-size: 22px;
+}
+
+h3 {
+    margin: 32px 0 8px;
+    font-size: 18px;
+}
+
+h4 {
+    margin: 16px 0 4px;
+    font-size: 15px;
+    color: var(--muted);
+}
+
+/* место работы - карточка, как проекты на главной */
+.sect2 {
+    margin: 12px 0;
+    padding: 4px 18px 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.sect2 h3 {
+    margin-top: 12px;
+}
+
+p {
+    margin: 8px 0;
+}
+
+ul {
+    margin: 4px 0;
+    padding-left: 22px;
+}
+
+li p {
+    margin: 4px 0;
+}
+
+em {
+    color: var(--muted);
+}
+
+.sect2 > .paragraph:first-of-type em {
+    font-style: normal;
+}
+
+#content {
+    padding-bottom: 48px;
+}
+
+@media print {
+    .site-nav {
+        display: none;
+    }
+}
